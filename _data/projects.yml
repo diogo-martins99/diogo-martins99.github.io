@@ -540,6 +540,11 @@
     src: media/projects/happynewrocket/screenshot-1-800.webp
     w: 800
     h: 450
+  - full: media/projects/happynewrocket/key-art-1920.webp
+    alt: Happy New Rocket key art
+    src: media/projects/happynewrocket/key-art-800.webp
+    w: 800
+    h: 450
   - full: media/projects/happynewrocket/screenshot-2-1920.webp
     src: media/projects/happynewrocket/screenshot-2-800.webp
     w: 800
