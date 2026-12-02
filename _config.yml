@@ -1,0 +1,27 @@
+# GitHub Pages builds this site with Jekyll. Content lives in _data/; layouts in _layouts/.
+title: Diogo Martins
+description: Unity developer and gameplay programmer in Lisbon. Combat, movement and progression systems.
+url: https://diogo-martins99.github.io
+
+# Personal details used across the site. Edit here, not in the pages.
+person:
+  name: Diogo Martins
+  role: Unity Developer · Gameplay Programmer
+  location: Lisbon, Portugal
+  studio: Fun Punch Games
+  studio_url: https://funpunchgames.com/
+  studio_since: "2021"   # joined May 2021
+  email: diogofm99@gmail.com
+  cv_url:                # empty hides every CV button; CV is being reworked
+  linkedin: https://www.linkedin.com/in/diogo-martins99/
+  github: https://github.com/diogo-martins99
+
+markdown: kramdown
+exclude:
+  - tools/
+  - images/
+  - README.txt
+  - LICENSE.txt
+  - .idea/
+  - Gemfile
+  - Gemfile.lock

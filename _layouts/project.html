@@ -1,0 +1,129 @@
+---
+layout: default
+body_class: project
+---
+{% assign p = site.data.projects | where: "slug", page.project | first %}
+{% assign ctx = p.context | downcase | replace: 'game jam', 'jam' %}
+
+<article class="wrap project-page">
+	<a class="back" href="{{ '/' | relative_url }}#work">← All work</a>
+
+	<header class="project-head">
+		<span class="tag tag-{{ ctx }}">{{ p.context }}</span>
+		<h1>{{ p.title }}</h1>
+		<p class="lede">{{ p.tagline }}</p>
+	</header>
+
+	{% if p.loop and p.loop.w > p.loop.h %}
+	<div class="project-hero block">
+		<video class="lazy-video" data-src="{{ p.loop.src }}" poster="{{ p.loop.poster }}" width="{{ p.loop.w }}" height="{{ p.loop.h }}" muted loop playsinline preload="none" aria-label="{{ p.title }} gameplay loop"></video>
+	</div>
+	{% else %}
+	<div class="project-hero{% if p.loop %} has-phone{% endif %}">
+		<div class="block"><img src="{{ p.banner }}" alt="{{ p.title }} banner" fetchpriority="high"></div>
+		{% if p.loop %}<div class="phone-loop block"><video class="lazy-video" data-src="{{ p.loop.src }}" poster="{{ p.loop.poster }}" width="{{ p.loop.w }}" height="{{ p.loop.h }}" muted loop playsinline preload="none" aria-label="{{ p.title }} gameplay loop"></video></div>{% endif %}
+	</div>
+	{% endif %}
+
+	<div class="project-grid">
+		<div class="project-main">
+			<section>
+				<h2>About the project</h2>
+				{{ p.about | markdownify }}
+			</section>
+
+			<section>
+				<h2>What I did</h2>
+				<ul class="roles">
+					{% for r in p.roles %}
+					<li class="block"><b>{{ r.title }}</b><span>{{ r.text }}</span></li>
+					{% endfor %}
+				</ul>
+			</section>
+
+			{% if p.breakdowns %}
+			<section id="breakdowns">
+				<h2>System breakdowns</h2>
+				{% if p.breakdowns_draft %}<p class="note">Being written. Each breakdown will cover the problem, the approach, a short clip and a code excerpt.</p>{% endif %}
+				<div class="breakdowns">
+					{% for b in p.breakdowns %}
+					<div class="breakdown block{% if p.breakdowns_draft %} is-draft{% endif %}">
+						<h3>{{ b.title }}</h3>
+						<dl>
+							<dt>Problem</dt><dd>{{ b.problem }}</dd>
+							<dt>Approach</dt><dd>{{ b.approach }}</dd>
+						</dl>
+						{% if b.code %}<pre><code>{{ b.code | xml_escape }}</code></pre>{% endif %}
+					</div>
+					{% endfor %}
+				</div>
+			</section>
+			{% endif %}
+		</div>
+
+		<aside class="facts block">
+			<dl>
+				{% if p.studio %}<dt>Made with</dt><dd>{{ p.studio }}</dd>{% endif %}
+				<dt>Genre</dt><dd>{{ p.genre }}</dd>
+				{% if p.platforms %}<dt>Platforms</dt><dd>{{ p.platforms }}</dd>{% endif %}
+				{% if p.status %}<dt>Status</dt><dd>{{ p.status }}</dd>{% endif %}
+				{% if p.year and p.year != 'TBC' %}<dt>Year</dt><dd>{{ p.year }}</dd>{% endif %}
+				{% if p.team %}<dt>Team</dt><dd>{{ p.team }} people</dd>{% endif %}
+				{% if p.duration %}<dt>Built in</dt><dd>{{ p.duration }}</dd>{% endif %}
+			</dl>
+			{% if p.synopsis != '' %}<p class="synopsis">{{ p.synopsis }}</p>{% endif %}
+			<ul class="pills">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+			{% if p.links or p.docs %}
+			<div class="btns">
+				{% for l in p.links %}<a class="btn" href="{{ l.url }}">{% if l.label == 'Download Link' %}Play on itch.io{% else %}{{ l.label }}{% endif %}</a>{% endfor %}
+			</div>
+			{% endif %}
+		</aside>
+	</div>
+
+	{% if p.youtube or p.video %}
+	<section class="project-video">
+		<h2>Video</h2>
+		<div class="block video-frame">
+			{% if p.youtube %}
+			<iframe src="https://www.youtube-nocookie.com/embed/{{ p.youtube }}?rel=0" title="{{ p.title }} trailer" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+			{% else %}
+			<video src="{{ p.video.src }}" poster="{{ p.video.poster }}" controls preload="none" playsinline aria-label="{{ p.title }} gameplay video"></video>
+			{% endif %}
+		</div>
+	</section>
+	{% endif %}
+
+	{% if p.docs %}
+	<section>
+		<h2>Documents</h2>
+		<div class="docs">
+			{% for d in p.docs %}
+			<a class="doc block" href="{{ d.url }}"><img src="{{ d.img }}" alt="{{ p.title }} document cover" loading="lazy"><span>Open on Google Drive ↗</span></a>
+			{% endfor %}
+		</div>
+	</section>
+	{% endif %}
+
+	{% if p.gallery.size > 0 %}
+	<section>
+		<h2>Gallery</h2>
+		<div class="gallery">
+			{% for g in p.gallery %}
+			{% if g.clip %}
+			<div class="shot block"><video class="lazy-video" data-src="{{ g.clip }}" poster="{{ g.poster }}" width="{{ g.w }}" height="{{ g.h }}" muted loop playsinline preload="none" aria-label="{{ p.title }} gameplay clip"></video></div>
+			{% else %}
+			<a class="shot block" href="{{ g.full }}" data-lightbox><img src="{{ g.src }}" alt="{{ p.title }} screenshot {{ forloop.index }}" {% if g.w > 0 %}width="{{ g.w }}" height="{{ g.h }}"{% endif %} loading="lazy"></a>
+			{% endif %}
+			{% endfor %}
+		</div>
+	</section>
+	{% endif %}
+
+	{% assign list = site.data.projects %}
+	{% for item in list %}{% if item.slug == p.slug %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+	{% assign n = list | size %}
+	{% assign next_i = i | plus: 1 | modulo: n %}
+	{% assign next = list[next_i] %}
+	<a class="next block" href="{{ next.slug }}.html"><span>Next project</span><b>{{ next.title }} →</b></a>
+</article>
