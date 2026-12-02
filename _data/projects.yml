@@ -145,15 +145,14 @@
   studio: Fun Punch Games
   genre: AR location-based mobile game
   platforms: iOS, Android
-  featured: 2
   year: '2023'
-  tile: media/projects/planetfree/pf-banner-slim-1600.webp
+  tile: media/projects/planetfree/tile-800.webp
   banner: media/projects/planetfree/pf-banner-slim-1600.webp
   loop:
-    src: media/projects/planetfree/rescue.mp4
-    poster: media/projects/planetfree/rescue-poster.webp
-    w: 452
-    h: 804
+    src: media/projects/planetfree/meo-world-optimzed.mp4
+    poster: media/projects/planetfree/meo-world-optimzed-poster.webp
+    w: 480
+    h: 1040
   about: Planet Free is a work-for-hire project which we developed at Fun Punch Games for a specific client. The
     production was somewhere at the one-year mark when I joined to help accelerate and improve its development.
     I was mostly responsible for augmenting the gamification and revamping the aesthetic. The game was officially
@@ -241,6 +240,7 @@
   genre: Roguelike action platformer
   platforms: PC (Steam)
   year: 2025
+  featured: 2
   card: Launched June 2025
   tile: media/projects/autogunheroes/tile-800.webp
   banner: media/projects/autogunheroes/banner-1600.webp

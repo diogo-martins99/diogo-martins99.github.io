@@ -38,10 +38,10 @@ body_class: home
 				<span class="meta">{{ p.studio }} · {{ p.genre }}</span>
 				<h3>{{ p.title }}</h3>
 				<p>{{ p.tagline }}</p>
-				{% if p.breakdowns %}
+				{% if p.breakdowns and p.breakdowns_draft != true %}
 				<ul class="pills">{% for b in p.breakdowns %}<li>{{ b.title }}</li>{% endfor %}</ul>
 				{% endif %}
-				<span class="go">See how it was built →</span>
+				<span class="go">{% if p.breakdowns and p.breakdowns_draft != true %}See how it was built →{% else %}See the project →{% endif %}</span>
 			</div>
 		</a>
 		{% endfor %}

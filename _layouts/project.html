@@ -41,7 +41,7 @@ body_class: project
 				</ul>
 			</section>
 
-			{% if p.breakdowns %}
+			{% if p.breakdowns and p.breakdowns_draft != true %}
 			<section id="breakdowns">
 				<h2>System breakdowns</h2>
 				{% if p.breakdowns_draft %}<p class="note">Being written. Each breakdown will cover the problem, the approach, a short clip and a code excerpt.</p>{% endif %}
