@@ -19,9 +19,7 @@ person:
 markdown: kramdown
 exclude:
   - tools/
-  - images/
   - README.txt
   - LICENSE.txt
-  - .idea/
   - Gemfile
   - Gemfile.lock
