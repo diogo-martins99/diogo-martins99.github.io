@@ -1,616 +1,106 @@
-<!DOCTYPE HTML>
-<!--
-	Landed by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
+---
+layout: default
+body_class: home
+---
+{% assign person = site.person %}
+{% assign featured = site.data.projects | where_exp: "p", "p.featured" | sort: "featured" %}
+{% assign others = site.data.projects | where_exp: "p", "p.featured == nil" %}
 
-<head>
-	<title>Diogo Martins - Portfolio</title>
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-
-	<!-- LinkedIn meta tags -->
-	<meta property='og:title' content='Diogo Martins - Portfolio' />
-	<meta property='og:image' content='https://imgur.com/wpDvkS2.jpg' />
-	<meta property='og:description'
-		content='Long story short, I am a person passionate about game development and the entertainment industry.' />
-	<meta property='og:url' content='https://diogo-martins99.github.io/' />
-	<link rel="stylesheet" href="assets/css/main.css" />
-	<link rel="stylesheet" href="assets/css/media.css" />
-	<noscript>
-		<link rel="stylesheet" href="assets/css/noscript.css" />
-	</noscript>
-</head>
-
-<body class="is-preload landing">
-	<div id="page-wrapper">
-
-		<!-- Banner -->
-		<section id="banner">
-			<div class="content">
-				<span class="image overlayed"><img src="media/me/d-02-trimmed-600.webp" alt="" width="600" height="600" fetchpriority="high" /></span>
-				<header class="main">
-					<h2>Diogo Martins</h2>
-					<p>Unity Developer<br>Gameplay Programmer</p>
-					<a href="https://drive.google.com/file/d/1eUsTNKNWO5U3lKcKeNwVsgXWPO3iHM4v/view?usp=sharing"
-						target="_blank" class="button cv fat small">CV</a>
-					<ul class="icons">
-						<li><a href="mailto:diogofm99@gmail.com" target="_blank"
-								class="icon solid alt fa-envelope"><span class="label">Email</span></a></li>
-						<li><a href="https://www.linkedin.com/in/diogo-martins99/" target="_blank"
-								class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a>
-							<!--<li><a href="#" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>-->
-						<li><a href="https://github.com/diogo-martins99" target="_blank"
-								class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-
-						<li><a href="https://twitter.com/diotins" target="_blank"
-								class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="https://www.instagram.com/therealdiotins/" target="_blank"
-								class="icon brands alt fa-instagram"><span class="label">Instagram</span></a></li>
-						<!-- <li><a href="https://www.facebook.com/diogo.fmartins99" target="_blank"
-								class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a> -->
-						<!-- <li><a href="mailto:diogofm99@gmail.com" target="_blank" class="icon solid alt "><span class="label">Email</span></a></li> -->
-					</ul>
-				</header>
-
-			</div>
-			<a href="#about-me" class="goto-next scrolly">Next</a>
-		</section>
-		<!-- 1 - About Me -->
-		<section id="about-me" class="spotlight cover style1 bottom">
-			<span class="image overlayed main"><img src="media/banner1-1600.webp" alt="" width="1600" height="900" loading="lazy" /></span>
-			<div class="content">
-				<div class="container">
-					<div class="row">
-						<!--<div class="col-4 col-12-medium">
-							<header>
-								<h2>Who am I?</h2>
-								<p>I'm a young man passionate about game development
-									and the entertainment industry. </p>
-							</header>
-						</div>
-						<div class="col-4 col-12-medium">
-							<p>From Lisbon, Portugal, I'm a 22 year-old man who has been in love with games ever
-								since I first layed my hands on a console as a kid. Back then, my best friend and
-								I would spend recess drawing new characters and level ideas inspired by our favorite
-								games.
-						</div>-->
-						<div class="col-4 col-12-medium">
-							<header>
-								<h2>Who am I?</h2>
-								<p>From Lisbon, Portugal, I'm a 24 year-old man passionate about game dev
-									and the entertainment industry</p>
-							</header>
-						</div>
-						<div class="col-4 col-12-medium">
-							<p>With around <b>5 years' experience</b> in game development, <b>Unity</b> has been my
-								go-to
-								engine, although I've delved into
-								<b>Unreal</b> as well. I've had the chance to work on many different genres of games
-								and develop them for a multitude of platforms, acquiring a wide range of
-								experience.
-							</p>
-						</div>
-						<div class="col-4 col-12-medium">
-							<p>Currently working at <a href="https://funpunchgames.com/" target="_blank">Fun Punch
-									Games</a>,
-								where I've been for almost 3 years, I've had the chance to work on genuinely thrilling
-								projects
-								and tackle great new challenges. From a multiplayer FPS to a geo-location AR game
-								and a top-down strategy RPG, there have been plenty of really fun games!
-							</p>
-						</div>
-
-					</div>
-					<hr class="minor colorized" />
-					<p>I am proud to say that I am a very ambitious person who is constantly eager to tackle
-						new challenges, learn new skills and grow as a professional,
-						ultimately striving to become a future master of the industry.
-						<br><br>
-						Aside from the game dev world, I am also a professional Kickboxing and Muay Thai
-						athlete with amateur National, European and World Champion medals.
-					</p>
-					<p class="small">
-						<b>Fav games:</b> Hollow Knight | Terraria | Hades | Far Cry 3 | Assassin's Creed II |
-						Mirror's Edge | Subnautica | Outlast | Amnesia: The Dark Descent
-						<br>Also a casual fan of competitive games including Call of Duty, Counter Strike, Rocket
-						League, Apex
-						Legends, and League of Legends.
-						<!--<br>Also a big fan of competitive FPS games including Call of Duty, Titanfall 2 and Apex
-						Legends.-->
-					</p>
-				</div>
-			</div>
-			<a href="#qualifications" class="goto-next scrolly">Next</a>
-		</section>
-
-		<!-- 2 - Qualifications -->
-		<section id="qualifications" class="wrapper style1 special fade-up">
-			<div class="container">
-				<header class="major">
-					<h2>What are my main qualifications?</h2>
-					<p></p>
-				</header>
-				<div class="box alt">
-					<div class="row aln-center gtr-uniform">
-						<section class="col-4 col-6-medium col-12-xsmall">
-							<span class="icon solid alt major fa-keyboard"></span>
-							<h3>Gameplay Programming</h3>
-							<p>I specialize in C# as a gameplay programmer. My expertise lies in translating
-								<!-- <p>I specialize in C# as a gameplay and generalist programmer. My expertise lies in translating  -->
-								creative visions into interactive gameplay mechanics, but I am also equipped
-								<!-- creative visions into interactive gameplay mechanics, but I am also equipped -->
-								with experience in UI implementation, game systems and tools programming, adapting well
-								to the evolving needs of game development projects.
-								<!-- with experience in UI implementation, game systems and tools programming.  -->
-							</p>
-							<!-- <p>I specialize in C# and object-oriented programming but I have worked with many
-								other languages such as C, C++, JavaScript and HTML both in game development and other
-								applications as well.
-							</p> -->
-						</section>
-
-						<section class="col-4 col-6-medium col-12-xsmall">
-							<span class="icon solid alt major fa-gamepad"></span>
-							<h3>Game Design</h3>
-							<p>I am deeply passionate about shaping immersive game experiences that resonate with
-								players.
-								Throughout my career, I have helped shape the direction of numerous projects
-								by actively contributing to the game design process.
-								<!-- participating in -->
-							</p>
-							<!-- <p>I am deeply passionate about crafting immersive game experiences that resonate with players, 
-								a passion that is evident in my experience in game design. Throughout my career, I have played a 
-								pivotal role in shaping the direction of numerous projects by actively contributing to the game 
-								design process.
-							</p> -->
-							<!-- <p>I also have a deep love for shaping immersive game experiences that resonate with players, 
-								and that is reflected on my experience in game design, a field which I 
-								took part in most of my projects.
-							</p> -->
-							<!-- <p>One of my most consistent roles in game development has been game design, which I have
-								been doing in most of my previous projects. Other extensions of this area such as World
-								and Level Design have also been a part of my work.
-							</p> -->
-						</section>
-
-						<section class="col-4 col-6-medium col-12-xsmall">
-							<span class="icon solid alt major fa-bomb"></span>
-							<h3>Fast-prototyping</h3>
-							<p>With a knack for rapid prototyping, I thrive in fast-paced environments where innovation
-								and
-								experimentation are paramount.
-								My aptitudes in other areas of development like animation, 3D modelling,
-								visual effects and shaders, allow me to efficiently prototype ideas with good-looking
-								visuals and juice.
-							</p>
-							<!-- <p>With a knack for rapid prototyping, I thrive in fast-paced environments where innovation and 
-								experimentation are paramount.
-								My aptitudes in other areas of development like animation, 3D modelling,
-								visual effects and shaders, allow me to more-effectively prototype ideas with aesthetic appeal.
-							</p> -->
-							<!-- <p>With skills in other areas of development like animation, 3D modelling, UI design,
-								visual effects and shaders I am able to quickly prototype ideas with good-looking 
-								visuals and juice.
-							</p> -->
-						</section>
-
-						<!--<section class="col-4 col-6-medium col-12-xsmall">
-							<span class="icon solid alt major fa-rocket"></span>
-							<span class="icon solid alt major fa-paint-brush"></span>
-							<h3>2D Art & Graphic Design</h3>
-							<p>UI design, promo-art, image manipulation and graphic design
-							   are all things I've worked, although I'd categorize my skills as intermediate. I specialize 
-							   in Photoshop and have basic knowledge in vector-based programs such as Illustrator.
-							</p>
-						</section>-->
-					</div>
-				</div>
-			</div>
-			<a href="#projects" class="goto-next scrolly">Next</a>
-		</section>
-
-		<!-- 3 - Main Projects-->
-
-		<section id="projects" class="wrapper style1 align-center special fade-up">
-			<div class="container2">
-				<header class="major">
-					<h2>Highlighted Projects</h2>
-				</header>
-			</div>
-		</section>
-		<!-- 3.1 - Plastic Heroes -->
-		<section class="spotlight small style2 left has-video">
-			<span class="image fit main has-video"><img src="media/projects/plasticheroes/gameplay-optimized-poster.webp" alt="" 
-				loading="lazy" width="800" height="448" /><video class="lazy-video" data-src="media/projects/plasticheroes/gameplay-optimized.mp4" poster="media/projects/plasticheroes/gameplay-optimized-poster.webp" width="800" height="448" muted loop playsinline preload="none"></video></span>
-			<!-- <div class="video embed fit"><video src="images/projects/plasticheroes/Gameplay-Footage-Compressed.mp4"></video></div> -->
-			<div class="content">
-				<header>
-					<h2>Plastic Heroes</h2>
-					<p class="subtitle">A fast-paced roguelite co-op FPS in a kid's imaginative world.</p>
-				</header>
-				<ul class="actions">
-					<li><a href="plastic-heroes.html" target="_blank" class="button">See more</a></li>
-				</ul>
-			</div>
-			<a href="#other" class="goto-next scrolly">Next</a>
-		</section>
-		<!-- 3.2 - PLANET FREE -->
-		<section class="spotlight small style1 right">
-			<span class="image fit main"><img src="media/projects/planetfree/pf-banner-3-1600.webp" alt="" 
-				loading="lazy" width="1600" height="956" /></span>
-			<div class="content">
-				<header>
-					<h2>Planet Free</h2>
-					<p class="subtitle">An augmented reality location-based game.</p>
-				</header>
-				<ul class="actions">
-					<li><a href="planet-free.html" target="_blank" class="button">See more</a></li>
-				</ul>
-			</div>
-			<a href="#other" class="goto-next scrolly">Next</a>
-		</section>
-
-		<!-- Four -->
-		<section id="other" class="wrapper style1 align-center special fade-up">
-			<div class="container2">
-				<header class="major">
-					<h2>Other Projects</h2>
-				</header>
-				<!-- Gallery -->
-				<div class="gallery style3 small onscroll-fade-in">
-					<!--
-					<article>
-						<!-
-							<a href="plastic-heroes.html" class="image2"><img src="images/projects/plasticheroes/Header.png" alt="" /></a>
-						->
-						<!-<a href="https://funpunchgames.com/plasticheroes/" target="_blank" class="image2"><img src="images/projects/plasticheroes/Plastic Heroes w Title - small.png" alt="" /></a>->
-							<a href="plastic-heroes.html" target="_blank" class="image2"><img src="images/projects/plasticheroes/Plastic Heroes w Title - small.png" alt="" /></a>
-							<div class="caption">
-								<h3>Plastic Heroes</h3>
-								<p class="subtitle">Co-op Roguelite FPS</p>
-								<p class="details"> Gameplay Programmer  | Game Designer </p>
-							</div>
-							<div>
-							</div>
-						</article>
-					-->
-					<!--
-					<article>
-						<a href="https://www.planetfree.com/" target="_blank" class="image2"><img src="images/projects/planetfree/Header.png" alt="" /></a>
-						<div class="caption">
-							<h3>Planet Free</h3>
-							<p class="subtitle">Augmented Reality Location based Game</p>
-							<p class="details"> Programmer | Game Designer </p>
-						</div>
-						<div>
-						</div>
-					</article>
-					-->
-					<article>
-						<a href="bomb-it.html" target="_blank" class="image2"><img
-								src="media/projects/bombit/header-800.webp" alt="" loading="lazy" width="800" height="391" /></a>
-						<div class="caption">
-							<h3>Bomb It</h3>
-							<p class="subtitle"> Mobile Hyper-Casual</p>
-							<p class="details"> Programmer | Game Designer | 3D Artist | VFX Artist </p>
-						</div>
-						<div>
-						</div>
-					</article>
-					<article>
-						<a href="crypto-bird.html" target="_blank" class="image2"><img
-								src="media/projects/cryptobird/banner-800.webp" alt="" loading="lazy" width="700" height="393" /></a>
-						<div class="caption">
-							<h3>Crypto Bird</h3>
-							<p class="subtitle"> NFT Endless Runner</p>
-							<p class="details"> Programmer | Game Designer </p>
-						</div>
-						<div>
-						</div>
-					</article>
-					<article>
-						<a href="illuminants.html" target="_blank" class="image2"><img
-								src="media/projects/illuminants/spotlight2-800.webp" alt="" loading="lazy" width="800" height="465" /></a>
-						<div class="caption">
-							<h3>Illuminants</h3>
-							<p class="subtitle">Top-Down Puzzle Game</p>
-							<p class="details">Programmer | Game Designer | 2D Artist</p>
-						</div>
-					</article>
-					<article>
-						<a href="face-masher.html" target="_blank" class="image2"><img
-								src="media/projects/facemasher/spotlight-800.webp" alt="" loading="lazy" width="800" height="450" /></a>
-						<div class="caption">
-							<h3>Face Masher</h3>
-							<p class="subtitle"> Mobile Hyper-Casual</p>
-							<p class="details"> Programmer | Game Designer </p>
-						</div>
-					</article>
-
-					<article>
-						<a href="happy-new-rocket.html" target="_blank" class="image2"><img
-								src="media/projects/happynewrocket/spotlight-800.webp" alt="" width="800" height="450" loading="lazy" /></a>
-						<div class="caption">
-							<h3>Happy New Rocket</h3>
-							<p class="subtitle">Multiplayer Action Battle</p>
-							<p class="details"> Programmer | Game Designer</p>
-						</div>
-					</article>
-					<article>
-						<a href="holy-hell.html" target="_blank" class="image2"><img
-								src="media/projects/holyhell/spotlight-800.webp" alt="" loading="lazy" width="800" height="448" /></a>
-						<div class="caption">
-							<h3>Holy Hell</h3>
-							<p class="subtitle">Top-Down Action-Adventure</p>
-							<p class="details">Programmer | Game Designer | 2D Artist | Marketing Manager</p>
-						</div>
-					</article>
-					<article>
-						<a href="bernardino.html" target="_blank" class="image2"><img
-								src="media/projects/bernardino/banner-square-800.webp" alt="" loading="lazy" width="800" height="800" /></a>
-						<div class="caption">
-							<h3>Bernardino</h3>
-							<p class="subtitle">Physics-Based Adventure</p>
-							<p class="details">Programmer | Game Designer | 2D Artist | 3D Artist</p>
-						</div>
-					</article>
-
-					<article>
-						<a href="zoo-quest.html" target="_blank" class="image2"><img
-								src="media/projects/zooquest/spotlight-800.webp" alt="" loading="lazy" width="800" height="404" /></a>
-						<div class="caption">
-							<h3>Zoo Quest</h3>
-							<p class="subtitle">Riddle/Puzzle Walking Sim</p>
-							<p class="details">Programmer | Game Designer | 2D Artist | 3D Artist</p>
-						</div>
-					</article>
-					<article>
-						<a href="find-your-everything.html" target="_blank" class="image2"><img
-								src="media/projects/findyoureverything/spotlight-800.webp" alt="" loading="lazy" width="800" height="640" /></a>
-						<div class="caption">
-							<h3>Find Your Everything</h3>
-							<p class="subtitle">Experimental Sim</p>
-							<p class="details">Programmer | Game Designer </p>
-						</div>
-					</article>
-					<article>
-						<a href="atmu.html" target="_blank" class="image2"><img src="media/projects/atmu/banner-800.webp"
-								alt="" loading="lazy" width="800" height="450" /></a>
-						<div class="caption">
-							<h3>ATMU</h3>
-							<p class="subtitle">Side-Scroller Adventure</p>
-							<p class="details">Programmer | Game Designer</p>
-						</div>
-					</article>
-					<!--
-					<article>
-						<a href="herois-do-mar.html" class="image2"><img src="images/projects/heroisdomar/banner1.jpg"
-								alt="" /></a>
-						<div class="caption">
-							<h3>Heróis do Mar</h3>
-							<p class="subtitle">Multiplayer Arena Brawler</p>
-							<p class="details">Game Designer</p>
-						</div>
-					</article>
-					-->
-				</div>
-			</div>
-			<!--<footer class="major">
-				<a href="https://diotins.itch.io/" target="_blank" class="button fat">Other Projects</a>
-
-			</footer>-->
-
-		</section>
-
-		<!--<section id="other" class="spotlight small style2 right">
-			<span class="image fit main"><img src="images/me/redoak_team_goofy.png" alt="" /></span>
-			<div class="content">
-				<header>
-					<h2>Other projects</h2>
-					<p class="subtitle">From game jams to prototypes, here you can check other smaller projects.</p>
-				</header>
-				<ul class="actions">
-					<li><a href="holy-hell.html" class="button">See more</a></li>
-				</ul>
-			</div>
-			<a href="#other" class="goto-next scrolly">Next</a>
-		</section>-->
-
-		<section id="accolades" class="wrapper style1 align-center special fade-up">
-			<div class="container2">
-				<header class="major">
-					<h2>Accolades</h2>
-				</header>
-				<ul class="accolades-list">
-					<li>
-						<img src="images/accolades/loadingzone.png" class="alt" alt="Loading Zone" loading="lazy">
-						<b>Loading Zone Spotlight Award 2019</b>
-						<span>2nd place award with several games</span>
-					</li>
-					<li>
-						<img src="images/accolades/indieX2019.png" class="alt" alt="Indie X 2019" loading="lazy">
-						<b>Indie X 2019 Finalist</b>
-						<span>Finalist at Indie X with Heróis do Mar</span>
-					</li>
-					<li>
-						<img src="images/accolades/lusofona.png" class="alt" alt="Lusófona" loading="lazy">
-						<b>Best Concept Award</b>
-						<span>Lusófona's Best Concept Award with Heróis do Mar</span>
-					</li>
-					<li>
-						<img src="images/accolades/indieX2018.png" class="alt" alt="Indie X 2018" loading="lazy">
-						<b>Indie X 2018 Finalist</b>
-						<span>Finalist at Indie X with Illuminants</span>
-					</li>
-					<li>
-						<img src="images/accolades/fnac.png" class="alt" alt="FNAC" loading="lazy">
-						<b>Best Game Award</b>
-						<span>FNAC's Best Game Award with Illuminants</span>
-					</li>
-					<li>
-						<img src="images/accolades/lusofona.png" class="alt" alt="Lusófona" loading="lazy">
-						<b>Honorable Mention</b>
-						<span>Lusófona's Honorable Mention with ATMU</span>
-					</li>
-				</ul>
-			</div>
-		</section>
-
-
-		<!------------------------------------------------------------>
-
-		<!-- Three -->
-		<!--<section id="three" class="spotlight style2 right">
-			<span class="image fit main"><img src="images/projects/holyhell/spotlight2.JPG" alt="" /></span>
-			<div class="content">
-				<header>
-					<h2>Holy Hell</h2>
-					<p class="subtitle">Programming | Game Design | UI Design</p>
-				</header>
-				<p>Holy Hell is an adventure game</p>
-				<ul class="actions">
-					<li><a href="holy-hell.html" class="button">Learn More</a></li>
-				</ul>
-			</div>
-			<a href="#four" class="goto-next scrolly">Next</a>
-		</section>
-
-		<!-- Four -->
-		<!--<section id="Four" class="spotlight style3 left">
-			<span class="image fit main bottom"><img src="images/pic04.jpg" alt="" /></span>
-			<div class="content">
-				<header>
-					<h2>Interdum felis blandit praesent sed augue</h2>
-					<p>Accumsan integer ultricies aliquam vel massa sapien phasellus</p>
-				</header>
-				<p>Feugiat accumsan lorem eu ac lorem amet ac arcu phasellus tortor enim mi mi nisi praesent adipiscing.
-					Integer mi sed nascetur cep aliquet augue varius tempus lobortis porttitor lorem et accumsan
-					consequat adipiscing lorem.</p>
-				<ul class="actions">
-					<li><a href="#" class="button">Learn More</a></li>
-				</ul>
-			</div>
-			<a href="#five" class="goto-next scrolly">Next</a>
-		</section>
-
-		<!-- Five -->
-		<!--<section id="five" class="spotlight style2 right">
-			<span class="image fit main"><img src="images/pic03.jpg" alt="" /></span>
-			<div class="content">
-				<header>
-					<h2>Interdum amet non magna accumsan</h2>
-					<p>Nunc commodo accumsan eget id nisi eu col volutpat magna</p>
-				</header>
-				<p>Feugiat accumsan lorem eu ac lorem amet ac arcu phasellus tortor enim mi mi nisi praesent adipiscing.
-					Integer mi sed nascetur cep aliquet augue varius tempus lobortis porttitor lorem et accumsan
-					consequat adipiscing lorem.</p>
-				<ul class="actions">
-					<li><a href="#" class="button">Learn More</a></li>
-				</ul>
-			</div>
-			<a href="#six" class="goto-next scrolly">Next</a>
-		</section>
-
-		<!-- Six -->
-		<!--<section id="six" class="spotlight style3 left">
-			<span class="image fit main bottom"><img src="images/pic04.jpg" alt="" /></span>
-			<div class="content">
-				<header>
-					<h2>Interdum felis blandit praesent sed augue</h2>
-					<p>Accumsan integer ultricies aliquam vel massa sapien phasellus</p>
-				</header>
-				<p>Feugiat accumsan lorem eu ac lorem amet ac arcu phasellus tortor enim mi mi nisi praesent adipiscing.
-					Integer mi sed nascetur cep aliquet augue varius tempus lobortis porttitor lorem et accumsan
-					consequat adipiscing lorem.</p>
-				<ul class="actions">
-					<li><a href="#" class="button">Learn More</a></li>
-				</ul>
-			</div>
-			<a href="#seven" class="goto-next scrolly">Next</a>
-		</section>
-
-		<!-- Seven AKA OTHER PROJECTS -->
-
-
-		<!-- Five -->
-		<!--<section id="five" class="wrapper style2 special fade">
-			<div class="container">
-				<header>
-					<h2>Magna faucibus lorem diam</h2>
-					<p>Ante metus praesent faucibus ante integer id accumsan eleifend</p>
-				</header>
-				<form method="post" action="#" class="cta">
-					<div class="row gtr-uniform gtr-50">
-						<div class="col-8 col-12-xsmall"><input type="email" name="email" id="email"
-								placeholder="Your Email Address" /></div>
-						<div class="col-4 col-12-xsmall"><input type="submit" value="Get Started" class="fit primary" />
-						</div>
-					</div>
-				</form>
-			</div>
-		</section>-->
-
-		<!-- Thanks Note -->
-		<section id="thanks-note" class="wrapper style2 special fade">
-			<div class="container">
-				<header>
-					<h2>Thank you for your time!</h2>
-					<p>You can find more details about me and my work in my
-						<a class="dark"
-							href="https://drive.google.com/file/d/1pFxBEYnO9hSdU497zqQS2ztgYVE8w04E/view?usp=sharing"
-							target="_blank">Curriculum Vitae</a>
-						<br>I hope to hear from you in the future :)
-					</p>
-				</header>
-			</div>
-		</section>
-		<!-- Footer -->
-		<footer id="footer">
-			<ul class="icons">
-				<li><a href="mailto:diogofm99@gmail.com" target="_blank" class="icon solid style2 fa-envelope"><span
-							class="label">Email</span></a></li>
-				<li><a href="https://www.linkedin.com/in/diogo-martins99/" target="_blank"
-						class="icon brands style2 fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-				<!-- <li><a href="https://www.facebook.com/diogo.fmartins99" target="_blank" class="icon brands style2 fa-facebook-f"><span class="label">Facebook</span></a></li> -->
-				<li><a href="https://github.com/diogo-martins99" target="_blank"
-						class="icon brands style2 fa-github"><span class="label">GitHub</span></a></li>
-				<li><a href="https://twitter.com/diotins" target="_blank" class="icon brands style2 fa-twitter"><span
-							class="label">Twitter</span></a></li>
-				<li><a href="https://www.instagram.com/therealdiotins/" target="_blank"
-						class="icon brands style2 fa-instagram"><span class="label">Instagram</span></a></li>
-			</ul>
-			<br>
-			<ul class="copyright">
-				<li>&copy; Diogo Martins. All rights reserved.</li>
-				<li>Design: <a href="http://html5up.net">HTML5 UP</a> customized by Diogo Martins</li>
-			</ul>
-		</footer>
-
+<section class="hero wrap">
+	<div class="hero-text">
+		<p class="eyebrow">{{ person.role }} · {{ person.location }}</p>
+		<h1>I make games <span class="pop">fun</span> to play.</h1>
+		<p class="lede">I build combat, movement and progression systems in Unity, and I care about how they feel in the hands. At <a href="{{ person.studio_url }}">{{ person.studio }}</a> since {{ person.studio_since }}.</p>
+		<div class="btns">
+			<a class="btn" href="#work">See my work</a>
+			{% if person.cv_url %}<a class="btn btn-yellow" href="{{ person.cv_url }}">Get my CV</a>{% endif %}
+		</div>
 	</div>
+	<figure class="hero-clip">
+		<div class="block">
+			<video class="lazy-video" data-src="media/projects/plasticheroes/combat-loop.mp4" poster="media/projects/plasticheroes/combat-loop-poster.webp" width="1280" height="720" muted loop playsinline preload="none" aria-label="Shelf Heroes combat gameplay"></video>
+		</div>
+		<figcaption class="sticker">Shelf Heroes · combat</figcaption>
+		<img class="me" src="media/me/d-02-trimmed-600.webp" alt="Portrait of Diogo Martins" width="600" height="600" fetchpriority="high">
+	</figure>
+</section>
 
-	<!-- Scripts -->
-	<script src="assets/js/jquery.min.js"></script>
-	<script src="assets/js/jquery.poptrox.min.js"></script>
-	<script src="assets/js/jquery.scrolly.min.js"></script>
-	<script src="assets/js/jquery.dropotron.min.js"></script>
-	<script src="assets/js/jquery.scrollex.min.js"></script>
-	<script src="assets/js/browser.min.js"></script>
-	<script src="assets/js/breakpoints.min.js"></script>
-	<script src="assets/js/util.js"></script>
-	<script src="assets/js/main.js"></script>
-	<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-lazyload/12.0.0/lazyload.min.js"></script>
-	<script>
-		document.addEventListener("DOMContentLoaded", function () {
-			var lazyLoadInstance = new LazyLoad({
-				elements_selector: ".lazyload" // CSS class selector for lazy-loadable elements
-			});
-		});
-	</script> -->
+<section class="wrap section" id="work">
+	<h2 class="section-title">Featured builds</h2>
+	<div class="featured">
+		{% for p in featured %}
+		<a class="card block card-{{ forloop.index }}" href="{{ p.slug }}.html">
+			<div class="toy-media">
+				<img src="{{ p.cover | default: p.banner }}" alt="{{ p.title }} key art" loading="lazy">
+				{% if p.loop %}<video class="hover-loop" data-src="{{ p.loop.src }}" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play-chip" aria-hidden="true">▶ clip</span>{% endif %}
+			</div>
+			<div class="card-body">
+				<span class="meta">{{ p.studio }} · {{ p.genre }}</span>
+				<h3>{{ p.title }}</h3>
+				<p>{{ p.tagline }}</p>
+				{% if p.breakdowns and p.breakdowns_draft != true %}
+				<ul class="pills">{% for b in p.breakdowns %}<li>{{ b.title }}</li>{% endfor %}</ul>
+				{% endif %}
+				<span class="go">{% if p.breakdowns and p.breakdowns_draft != true %}See how it was built →{% else %}See the project →{% endif %}</span>
+			</div>
+		</a>
+		{% endfor %}
+	</div>
+</section>
 
-	<script src="assets/js/lazy-video.js"></script>
-</body>
+<section class="wrap section">
+	<h2 class="section-title">More from the toybox</h2>
+	<ul class="legend" aria-label="Project types">
+		<li><span class="tag tag-studio">Studio</span> made at Fun Punch Games</li>
+		<li><span class="tag tag-client">Client</span> work for hire</li>
+		<li><span class="tag tag-jam">Game jam</span> made in days</li>
+		<li><span class="tag tag-student">Student</span> university projects</li>
+	</ul>
+	<div class="shelf">
+		{% for p in others %}
+		{% assign ctx = p.context | downcase | replace: 'game jam', 'jam' %}
+		<a class="toy block" href="{{ p.slug }}.html">
+			<div class="toy-media">
+				<img src="{{ p.tile }}" alt="{{ p.title }} cover art" loading="lazy" width="800" height="600">
+				{% if p.loop %}<video class="hover-loop" data-src="{{ p.loop.src }}" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play-chip" aria-hidden="true">▶ clip</span>{% endif %}
+			</div>
+			<div class="toy-body">
+				<span class="tag tag-{{ ctx }}">{{ p.context }}</span>
+				<h3>{{ p.title }}</h3>
+				<p>{{ p.genre }}{% if p.card %} · {{ p.card }}{% endif %}</p>
+			</div>
+		</a>
+		{% endfor %}
+	</div>
+</section>
 
-</html>
+<section class="wrap section two" id="about">
+	<div class="block panel">
+		<h2 class="section-title">About me</h2>
+		<p>I'm a Unity developer from Lisbon. I've worked on a co-op shooter, an AR location game and a run of mobile prototypes. Gameplay code is home, with game design and visual polish right next to it: animation, VFX, shaders and all the small things that make a hit feel like a hit.</p>
+		<p>When I'm not coding, I'm in the ring. I compete in Kickboxing and Muay Thai, with amateur National, European and World Championship medals.</p>
+	</div>
+	<div class="block panel panel-yellow">
+		<h2 class="section-title">Awards</h2>
+		<ul class="awards">
+			{% for a in site.data.accolades %}
+			<li><span class="medal" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></span><div><b>{{ a.title }}</b><span>{{ a.detail }}</span></div></li>
+			{% endfor %}
+		</ul>
+	</div>
+</section>
+
+<section class="wrap section" id="contact">
+	<div class="block contact">
+		<div>
+			<h2 class="section-title">Let's build something</h2>
+			<p class="mail">{{ person.email }}</p>
+		</div>
+		<div class="btns">
+			<a class="btn btn-yellow" href="mailto:{{ person.email }}">Email me</a>
+			{% if person.cv_url %}<a class="btn btn-white" href="{{ person.cv_url }}">CV</a>{% endif %}
+			<a class="btn btn-white" href="{{ person.linkedin }}">LinkedIn</a>
+			<a class="btn btn-white" href="{{ person.github }}">GitHub</a>
+		</div>
+	</div>
+</section>

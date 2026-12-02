@@ -1,0 +1,1134 @@
+- slug: shelf-heroes
+  title: Shelf Heroes
+  tagline: A fast-paced roguelite co-op FPS in a kid’s imaginative world.
+  context: Studio
+  studio: Fun Punch Games
+  genre: Co-op roguelite FPS
+  platforms: PC (Steam)
+  featured: 1
+  year: TBC
+  status: In development
+  tile: media/projects/plasticheroes/plastic-heroes-800.webp
+  banner: media/projects/plasticheroes/hub-1600.webp
+  loop:
+    src: media/projects/plasticheroes/combat-loop.mp4
+    poster: media/projects/plasticheroes/combat-loop-poster.webp
+    w: 1280
+    h: 720
+  about: 'Shelf Heroes is Fun Punch Games'' own IP, published by Gameforge. It began as a drawing by our concept
+    artist that the whole team fell in love with. We built a first version in a one-week game jam, and the result
+    was strong enough to take into full production.
+
+
+    It is still in development, with the release date to be announced. It was first developed under the name
+    Plastic Heroes.'
+  roles:
+  - title: Pre-production R&D
+    text: This was our first ever tackle at a multiplayer FPS so there was a lot of research involved before ever
+      opening Unity and starting to develop game systems.
+  - title: Fast Prototyping
+    text: I was responsible for the implementation of core game systems that were mandatory in the prototype stage
+      and due in a relatively short period.
+  - title: Gameplay Programming
+    text: I built gameplay mechanics and systems, including the combat system (shooting, weapons, melee), part of
+      the movement system, and the powers, progression and status systems.
+  - title: General Programming
+    text: I am also a generalist programmer that works on UI systems, tools and any other project necessities.
+  - title: Game Design
+    text: I take part in the game design process, brainstorming and balancing of gameplay systems.
+  - title: Unity Animations
+    text: I am responsible for most player animations, whether for movement, combat or any other, made directly
+      inside the Unity Engine.
+  - title: Visual Tweaking and Juice
+    text: I am responsible for visual tweaking (light baking, post processing and shaders) as well as juice (visual
+      effects, freeze frames, camera shakes, etc).
+  tags:
+  - Roguelite
+  - Multiplayer Co-op
+  - First-Person Shooter
+  synopsis: Mix & match toy parts to create a unique set of abilities and face unpredictable challenges in tiny
+    worlds, all while uncovering a heart warming mystery as your life unpredictably shifts!
+  links:
+  - label: Wishlist on Steam
+    url: https://store.steampowered.com/app/3151140/Shelf_Heroes/
+  video:
+    src: media/projects/plasticheroes/gameplay-footage-compressed.mp4
+    poster: media/projects/plasticheroes/gameplay-footage-compressed-poster.webp
+  gallery:
+  - full: media/projects/plasticheroes/plastic-heroes-1920.webp
+    src: media/projects/plasticheroes/plastic-heroes-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/plasticheroes/tube-city-1920.webp
+    src: media/projects/plasticheroes/tube-city-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/plasticheroes/plastic-heroes-1-1920.webp
+    src: media/projects/plasticheroes/plastic-heroes-1-800.webp
+    w: 800
+    h: 467
+  - clip: media/projects/plasticheroes/wall-run.mp4
+    poster: media/projects/plasticheroes/wall-run-poster.webp
+    w: 500
+    h: 230
+  - clip: media/projects/plasticheroes/gameplay-optimized.mp4
+    poster: media/projects/plasticheroes/gameplay-optimized-poster.webp
+    w: 800
+    h: 448
+  - clip: media/projects/plasticheroes/rex-optimized.mp4
+    poster: media/projects/plasticheroes/rex-optimized-poster.webp
+    w: 600
+    h: 336
+  - clip: media/projects/plasticheroes/diceinteractable-optimized.mp4
+    poster: media/projects/plasticheroes/diceinteractable-optimized-poster.webp
+    w: 1280
+    h: 716
+  - full: media/projects/plasticheroes/room-screenshot-1920.webp
+    src: media/projects/plasticheroes/room-screenshot-800.webp
+    w: 800
+    h: 393
+  - full: media/projects/plasticheroes/plasticheroes-slide-1920.webp
+    src: media/projects/plasticheroes/plasticheroes-slide-800.webp
+    w: 800
+    h: 449
+  - full: media/projects/plasticheroes/hub2-1920.webp
+    src: media/projects/plasticheroes/hub2-800.webp
+    w: 800
+    h: 501
+  - full: media/projects/plasticheroes/doorways-and-gimmicks2-1920.webp
+    src: media/projects/plasticheroes/doorways-and-gimmicks2-800.webp
+    w: 800
+    h: 527
+  - full: media/projects/plasticheroes/garden-1920.webp
+    src: media/projects/plasticheroes/garden-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/plasticheroes/end-screen-1920.webp
+    src: media/projects/plasticheroes/end-screen-800.webp
+    w: 800
+    h: 450
+  - clip: media/projects/plasticheroes/store.mp4
+    poster: media/projects/plasticheroes/store-poster.webp
+    w: 1280
+    h: 720
+  - full: media/projects/plasticheroes/stickers-1920.webp
+    src: media/projects/plasticheroes/stickers-800.webp
+    w: 800
+    h: 545
+  - full: media/projects/plasticheroes/proto-on-the-controller2-1920.webp
+    src: media/projects/plasticheroes/proto-on-the-controller2-800.webp
+    w: 800
+    h: 514
+  - full: media/projects/plasticheroes/characters-posed-1920.webp
+    src: media/projects/plasticheroes/characters-posed-800.webp
+    w: 800
+    h: 450
+  breakdowns_draft: true
+  breakdowns:
+  - title: Combat system
+    problem: TBC
+    approach: TBC
+  - title: Powers system
+    problem: TBC
+    approach: TBC
+  - title: Status effects
+    problem: TBC
+    approach: TBC
+  - title: Progression
+    problem: TBC
+    approach: TBC
+  cover: media/projects/plasticheroes/key-art-1500.webp
+- slug: planet-free
+  title: Planet Free
+  tagline: An augmented reality location-based mobile game.
+  context: Client
+  studio: Fun Punch Games
+  genre: AR location-based mobile game
+  platforms: iOS, Android
+  year: '2023'
+  tile: media/projects/planetfree/tile-800.webp
+  banner: media/projects/planetfree/pf-banner-slim-1600.webp
+  loop:
+    src: media/projects/planetfree/meo-world-optimzed.mp4
+    poster: media/projects/planetfree/meo-world-optimzed-poster.webp
+    w: 480
+    h: 1040
+  about: Planet Free is a work-for-hire project which we developed at Fun Punch Games for a specific client. The
+    production was somewhere at the one-year mark when I joined to help accelerate and improve its development.
+    I was mostly responsible for augmenting the gamification and revamping the aesthetic. The game was officially
+    launched in August 2023.
+  roles:
+  - title: Gameplay Programming
+    text: I implemented gameplay systems, mechanics and specific tools that helped the development of the project.
+  - title: UI Systems Programming
+    text: I was responsible for the implementation of many UI systems.
+  - title: Art Pass
+    text: I was in charge of revamping and embellishing many of the games visuals, more specifically the world,
+      the rescue mini-game and some UI (you can check some of the work samples [here](https://drive.google.com/drive/folders/1FlqMRW-naau0q44CuKNECTCrnUh-0grQ)).
+  - title: All-Round Juice
+    text: I was responsible for sprucing up visuals and improve game feel by tweaking animations and adding VFX
+      along with custom shaders.
+  tags:
+  - Augmented Reality
+  - Location-based
+  - Mobile
+  synopsis: Planet Free is a contemporary treasure hunt. A Pokémon GO-style game that connects players to their
+    favorite brands by rewarding them with vouchers, discounts, tickets, prizes, and exclusive products.
+  links:
+  - label: Official Website
+    url: https://www.planetfree.com/
+  youtube: QDp6ISlvcW8
+  gallery:
+  - full: media/projects/planetfree/loading-screen1-1920.webp
+    src: media/projects/planetfree/loading-screen1-800.webp
+    w: 386
+    h: 791
+  - full: media/projects/planetfree/gameplay-ss-1920.webp
+    src: media/projects/planetfree/gameplay-ss-800.webp
+    w: 800
+    h: 1000
+  - clip: media/projects/planetfree/meo-world-optimzed.mp4
+    poster: media/projects/planetfree/meo-world-optimzed-poster.webp
+    w: 480
+    h: 1040
+  - full: media/projects/planetfree/mcdonald-s-world-1920.webp
+    src: media/projects/planetfree/mcdonald-s-world-800.webp
+    w: 396
+    h: 794
+  - clip: media/projects/planetfree/msw-stage.mp4
+    poster: media/projects/planetfree/msw-stage-poster.webp
+    w: 436
+    h: 894
+  - full: media/projects/planetfree/screenshot-grass-white-1920.webp
+    src: media/projects/planetfree/screenshot-grass-white-800.webp
+    w: 536
+    h: 957
+  - clip: media/projects/planetfree/checkpoint-red.mp4
+    poster: media/projects/planetfree/checkpoint-red-poster.webp
+    w: 402
+    h: 804
+  - clip: media/projects/planetfree/rescue.mp4
+    poster: media/projects/planetfree/rescue-poster.webp
+    w: 452
+    h: 804
+  - full: media/projects/planetfree/rescue-screenshot-1920.webp
+    src: media/projects/planetfree/rescue-screenshot-800.webp
+    w: 800
+    h: 1674
+  - clip: media/projects/planetfree/rewards-wizink.mp4
+    poster: media/projects/planetfree/rewards-wizink-poster.webp
+    w: 720
+    h: 720
+  - full: media/projects/planetfree/rewards-ps5-1920.webp
+    src: media/projects/planetfree/rewards-ps5-800.webp
+    w: 800
+    h: 800
+  breakdowns_draft: true
+  breakdowns:
+  - title: Rescue mini-game
+    problem: TBC
+    approach: TBC
+  - title: UI systems
+    problem: TBC
+    approach: TBC
+  cover: media/projects/planetfree/pf-banner-3-1600.webp
+- slug: autogun-heroes
+  title: 'Autogun Heroes: Supercharged'
+  tagline: A roguelike shoot-'em-up, rebuilt for PC from the mobile original.
+  context: Client
+  studio: Fun Punch Games for Nitro Games
+  genre: Roguelike action platformer
+  platforms: PC (Steam)
+  year: 2025
+  featured: 2
+  card: Launched June 2025
+  tile: media/projects/autogunheroes/tile-800.webp
+  banner: media/projects/autogunheroes/banner-1600.webp
+  cover: media/projects/autogunheroes/cover-1200.webp
+  loop:
+    src: media/projects/autogunheroes/trailer-loop.mp4
+    poster: media/projects/autogunheroes/trailer-loop-poster.webp
+    w: 1280
+    h: 720
+  about: 'Nitro Games asked Fun Punch Games to bring their mobile game Autogun Heroes to PC. We treated it as a
+    sequel rather than a straight port: a campaign story, a new meta-game and progression, new gameplay elements,
+    powers and passives, all aimed at a PC audience. It launched on Steam in June 2025.'
+  roles:
+  - title: Game Design
+    text: I helped design the PC sequel and shape the move from a mobile game to a PC audience.
+  - title: Gameplay Systems
+    text: I added new mechanics and systems, including reworked movement with a brand new dash, new powers, and
+      whole new progression systems.
+  - title: UI, Environments and the Hub
+    text: I did UI integration and environment visuals, and set up the whole new hub menu together with our
+      environment and 3D artists.
+  tags:
+  - Roguelike
+  - Shoot 'em up
+  - 2D Platformer
+  synopsis: Fight through alien-infested planets and rescue Gus's crew one by one, each hero bringing new abilities
+    to the team.
+  links:
+  - label: Steam page
+    url: https://store.steampowered.com/app/3328730/Autogun_Heroes_Supercharged/
+  - label: Fun Punch Games page
+    url: https://funpunchgames.com/autogun-heroes-supercharged.html
+  gallery:
+  - clip: media/projects/autogunheroes/dodge-roll.mp4
+    poster: media/projects/autogunheroes/dodge-roll-poster.webp
+    w: 960
+    h: 540
+  - full: media/projects/autogunheroes/shot-3-1920.webp
+    src: media/projects/autogunheroes/shot-3-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/autogunheroes/shot-5-1920.webp
+    src: media/projects/autogunheroes/shot-5-800.webp
+    w: 800
+    h: 450
+  - clip: media/projects/autogunheroes/combat-loop.mp4
+    poster: media/projects/autogunheroes/combat-loop-poster.webp
+    w: 1280
+    h: 720
+  - full: media/projects/autogunheroes/shot-1-1920.webp
+    src: media/projects/autogunheroes/shot-1-800.webp
+    w: 800
+    h: 450
+  - clip: media/projects/autogunheroes/power-pick.mp4
+    poster: media/projects/autogunheroes/power-pick-poster.webp
+    w: 960
+    h: 540
+  - full: media/projects/autogunheroes/shot-2-1920.webp
+    src: media/projects/autogunheroes/shot-2-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/autogunheroes/shot-4-1920.webp
+    src: media/projects/autogunheroes/shot-4-800.webp
+    w: 800
+    h: 450
+  - clip: media/projects/autogunheroes/ice-blocks.mp4
+    poster: media/projects/autogunheroes/ice-blocks-poster.webp
+    w: 960
+    h: 540
+  - full: media/projects/autogunheroes/shot-6-1920.webp
+    src: media/projects/autogunheroes/shot-6-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/autogunheroes/shot-7-1920.webp
+    src: media/projects/autogunheroes/shot-7-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/autogunheroes/r-16-1920.webp
+    src: media/projects/autogunheroes/r-16-800.webp
+    w: 800
+    h: 450
+- slug: bomb-it
+  title: Bomb It
+  tagline: Free exotic birds from their captors using ricocheting bombs
+  context: Studio
+  studio: Fun Punch Games
+  genre: Hyper-casual puzzle
+  platforms: Mobile
+  card: Prototype to soft launch
+  tile: media/projects/bombit/header-800.webp
+  banner: media/projects/bombit/header-1600.webp
+  loop:
+    src: media/projects/bombit/1.mp4
+    poster: media/projects/bombit/1-poster.webp
+    w: 704
+    h: 1260
+  about: 'Our idea for Bomb It was to make a game with a core mechanic that required very simple input while also
+    allowing for some iteration.
+
+
+    After creating a prototype, we felt that it had lots of potential so we reached out to publishers and as we
+    expected, we quickly got a deal.
+
+
+    The publisher gave us the green light to further develop the project and so we did, launching the game in the
+    USA and Canada for market testing and CPI analytics. The results weren''t as optimal as we wished so we decided
+    to stop allocating time and resources on this project.'
+  roles:
+  - title: Fast Prototyping
+    text: I was responsible for the fast prototyping of the initial concept behind this game.
+  - title: Gameplay Programming
+    text: I implemented all the gameplay and every other system the project needed.
+  - title: Game Design
+    text: Alongside my team, I was part of all the game design process behind this game.
+  - title: Level Design
+    text: I was responsible for designing, implementing and fine-tuning the levels.
+  - title: 3D Art
+    text: Using external tools I modelled 3d models that were required for the prototype and final iteration of
+      the project.
+  - title: Shaders
+    text: I implemented custom shaders for gameplay visuals (e.g. the gradient skybox).
+  - title: VFX
+    text: I was responsible for the visual effects and feedback that spruce up the game feel.
+  tags:
+  - Hyper-casual
+  - Puzzle
+  - Physics
+  synopsis: Bomb It is an hyper-casual game in which you set captive birds free with ricocheting bombs and projectiles.
+  links: []
+  video:
+    src: media/projects/bombit/gameplay.mp4
+    poster: media/projects/bombit/gameplay-poster.webp
+  gallery:
+  - clip: media/projects/bombit/1.mp4
+    poster: media/projects/bombit/1-poster.webp
+    w: 704
+    h: 1260
+  - clip: media/projects/bombit/2.mp4
+    poster: media/projects/bombit/2-poster.webp
+    w: 704
+    h: 1260
+  - clip: media/projects/bombit/birds-caged.mp4
+    poster: media/projects/bombit/birds-caged-poster.webp
+    w: 748
+    h: 1008
+  - clip: media/projects/bombit/birds.mp4
+    poster: media/projects/bombit/birds-poster.webp
+    w: 838
+    h: 824
+  - clip: media/projects/bombit/birds-2.mp4
+    poster: media/projects/bombit/birds-2-poster.webp
+    w: 748
+    h: 884
+  - full: media/projects/bombit/color-concepts-1920.webp
+    src: media/projects/bombit/color-concepts-800.webp
+    w: 800
+    h: 348
+- slug: face-masher
+  title: Face Masher
+  tagline: Casual goofy game where you mash faces as their parts quickly fall down
+  context: Studio
+  studio: Fun Punch Games
+  genre: Casual
+  platforms: Mobile
+  card: Publisher prototype
+  tile: media/projects/facemasher/spotlight-800.webp
+  banner: media/projects/facemasher/banner1-1600.webp
+  loop:
+    src: media/projects/facemasher/gameplay1.mp4
+    poster: media/projects/facemasher/gameplay1-poster.webp
+    w: 1080
+    h: 1920
+  about: 'The initial idea behind this project was to create a very simple but interesting gameplay that felt very
+    casual and if we were happy with it, reach out to publishers.
+
+
+    The first prototype had a mechanic pretty similar to the one in Face Masher (except it was more of a building
+    game) and it got the attention of a very successful publisher. They gave us the green light to further develop
+    the game so we could have a testable prototype ready for marketing.
+
+
+    The marketing tests came back with interesting results, but not enough to justify further developing the project.'
+  roles:
+  - title: Fast Prototyping
+    text: I was responsible for the fast prototyping of the initial concept behind this game.
+  - title: Gameplay Programming
+    text: I implemented all the gameplay and every other system the project needed.
+  - title: Game Design
+    text: Alongside my team, I was part of all the game design process behind this game.
+  - title: Shaders
+    text: I implemented custom shaders for gameplay visuals (e.g. the background skybox).
+  tags:
+  - Casual
+  - Goofy
+  - Relaxing
+  synopsis: Face Masher is a casual game in which you try to put faces together while their parts (eyes, nose, mouth,
+    etc) are falling down.
+  links: []
+  video:
+    src: media/projects/facemasher/gameplay.mp4
+    poster: media/projects/facemasher/gameplay-poster.webp
+  gallery:
+  - clip: media/projects/facemasher/gameplay1.mp4
+    poster: media/projects/facemasher/gameplay1-poster.webp
+    w: 1080
+    h: 1920
+  - clip: media/projects/facemasher/gameplay2.mp4
+    poster: media/projects/facemasher/gameplay2-poster.webp
+    w: 1080
+    h: 1920
+  - clip: media/projects/facemasher/gameplay3.mp4
+    poster: media/projects/facemasher/gameplay3-poster.webp
+    w: 1080
+    h: 1920
+  - clip: media/projects/facemasher/gameplay4.mp4
+    poster: media/projects/facemasher/gameplay4-poster.webp
+    w: 1080
+    h: 1920
+  - full: media/projects/facemasher/1-1920.webp
+    src: media/projects/facemasher/1-800.webp
+    w: 800
+    h: 1422
+  - full: media/projects/facemasher/2-1920.webp
+    src: media/projects/facemasher/2-800.webp
+    w: 800
+    h: 1422
+  - full: media/projects/facemasher/3-1920.webp
+    src: media/projects/facemasher/3-800.webp
+    w: 800
+    h: 1422
+  - full: media/projects/facemasher/4-1920.webp
+    src: media/projects/facemasher/4-800.webp
+    w: 800
+    h: 1422
+  - full: media/projects/facemasher/5-1920.webp
+    src: media/projects/facemasher/5-800.webp
+    w: 800
+    h: 1422
+  - full: media/projects/facemasher/6-1920.webp
+    src: media/projects/facemasher/6-800.webp
+    w: 800
+    h: 1422
+  - full: media/projects/facemasher/7-1920.webp
+    src: media/projects/facemasher/7-800.webp
+    w: 800
+    h: 1422
+  - full: media/projects/facemasher/8-1920.webp
+    src: media/projects/facemasher/8-800.webp
+    w: 800
+    h: 1422
+- slug: happy-new-rocket
+  title: Happy New Rocket
+  tagline: A frantic multiplayer action game where you battle for the best fireworks show until midnight
+  context: Game jam
+  studio: Red Oak Studios
+  genre: Online multiplayer action
+  year: '2020'
+  team: '4'
+  duration: 6 days
+  card: Online multiplayer in 6 days
+  tile: media/projects/happynewrocket/spotlight-800.webp
+  banner: media/projects/happynewrocket/header-1600.webp
+  about: 'On the final week of 2020, my college teammates and I decided to participate in the Weekly Game Jam 181
+    whose theme was "New Year''s Countdown".
+
+
+    The four of us hadn''t been involved in game jams in a long time but we always like to challenge ourselves so
+    we decided to make our first 3D jam and, even more ambitiously, a multiplayer online game!
+
+
+    At the time, I was working at Nerd Monkeys for a few months so my programming skills had already improved substantially
+    compared to when I was in college. Something that this project definitely reflected.
+
+
+    It''s worth stating that this game was developed in only 6 days, which is quite an accomplishment from our perspective!'
+  roles:
+  - title: Gameplay Programming
+    text: I was the gameplay programmer, implementing everything from scratch.
+  - title: Online Programming
+    text: I got the chance to work on part of the multiplayer implementation after I was finished with the gameplay
+      programming. The online implementation was done using the Photon and SmoothSync assets.
+  - title: Game Design
+    text: I've worked on the game's concept and game design.
+  tags:
+  - Online Multiplayer
+  - Action
+  - Top-down
+  - 3D
+  synopsis: Happy New Rocket is an online multiplayer action game in which the players compete for the best fireworks
+    show before the clock hits zero.
+  links:
+  - label: Download Link
+    url: https://redoak-studios.itch.io/happy-new-rocket
+  youtube: aQV76wVpdhA
+  gallery:
+  - full: media/projects/happynewrocket/screenshot-1-1920.webp
+    src: media/projects/happynewrocket/screenshot-1-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/happynewrocket/screenshot-2-1920.webp
+    src: media/projects/happynewrocket/screenshot-2-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/happynewrocket/screenshot-3-1920.webp
+    src: media/projects/happynewrocket/screenshot-3-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/happynewrocket/screenshot-4-1920.webp
+    src: media/projects/happynewrocket/screenshot-4-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/happynewrocket/screenshot-5-1920.webp
+    src: media/projects/happynewrocket/screenshot-5-800.webp
+    w: 800
+    h: 450
+- slug: holy-hell
+  title: Holy Hell
+  tagline: A chaotic and bloody vengeance that ends in God's death
+  context: Student
+  studio: Red Oak Studios
+  genre: Top-down action-adventure
+  team: '4'
+  duration: 6 months
+  card: Lead programmer, team of 4
+  tile: media/projects/holyhell/spotlight-800.webp
+  banner: media/projects/holyhell/banner-1600.webp
+  about: 'Holy Hell was a 6 month project that I developed in Unity with 3 colleagues of mine, for my last graduation
+    year. Aside from improving skills that I already had (e.g. programming), it helped me develop skills in project
+    management and marketing as well.
+
+
+    It remains a vertical slice.'
+  roles:
+  - title: Programming
+    text: I was Holy Hell's lead programmer, focusing mostly on gameplay.
+  - title: Game Design
+    text: I've worked on both game design and level design side-by-side with my colleagues.
+  - title: UI Design
+    text: With the use of Photoshop, I created Holy Hell's UI components, later tweaking and adding visual effects
+      in Unity.
+  - title: 2D Art
+    text: I was also responsible for creating promo-art and official documents for the game such as the Artbook
+      and the Spec Sheet.
+  - title: Marketing
+    text: Besides the creation of posters, banners and other promotional art, I was also the project's marketing
+      manager in charge of many social networks (Instagram, Twitter, IndieDB, etc) as well as all communications
+      with the press.
+  tags:
+  - Single-player
+  - Action-adventure
+  - Top-down
+  - 3D
+  synopsis: Holy Hell is an action-adventure game set in Heaven, where you are searching for God so you can avenge
+    your death. Fight angels, mythical beings, the Seven Virtues and God himself as you venture through all corners
+    of Heaven.
+  links: []
+  youtube: CAZge36NEHo
+  docs:
+  - url: https://drive.google.com/file/d/1W_QOXMSozPkX2T0er_ZO8uiWUJ9qYjCt/view?usp=sharing
+    img: media/projects/holyhell/spec-sheet-1600.webp
+  - url: https://drive.google.com/file/d/1DxEk58nolbF11e1v6KHLwBjIpuXDdTIS/view?usp=sharing
+    img: media/projects/holyhell/artbook-1600.webp
+  gallery:
+  - full: media/projects/holyhell/banner-1920.webp
+    src: media/projects/holyhell/banner-800.webp
+    w: 800
+    h: 374
+  - full: media/projects/holyhell/banner-1-1920.webp
+    src: media/projects/holyhell/banner-1-800.webp
+    w: 800
+    h: 663
+  - full: media/projects/holyhell/screenshot-0-1920.webp
+    src: media/projects/holyhell/screenshot-0-800.webp
+    w: 800
+    h: 448
+  - full: media/projects/holyhell/screenshot-1-1920.webp
+    src: media/projects/holyhell/screenshot-1-800.webp
+    w: 800
+    h: 467
+  - full: media/projects/holyhell/screenshot-2-1920.webp
+    src: media/projects/holyhell/screenshot-2-800.webp
+    w: 800
+    h: 449
+  - full: media/projects/holyhell/screenshot-3-1920.webp
+    src: media/projects/holyhell/screenshot-3-800.webp
+    w: 800
+    h: 449
+  - full: media/projects/holyhell/screenshot-4-1920.webp
+    src: media/projects/holyhell/screenshot-4-800.webp
+    w: 800
+    h: 448
+  - full: media/projects/holyhell/screenshot-5-1920.webp
+    src: media/projects/holyhell/screenshot-5-800.webp
+    w: 800
+    h: 448
+  - full: media/projects/holyhell/screenshot-6-1920.webp
+    src: media/projects/holyhell/screenshot-6-800.webp
+    w: 800
+    h: 448
+  - full: media/projects/holyhell/screenshot-7-1920.webp
+    src: media/projects/holyhell/screenshot-7-800.webp
+    w: 800
+    h: 448
+  - full: media/projects/holyhell/screenshot-8-1920.webp
+    src: media/projects/holyhell/screenshot-8-800.webp
+    w: 800
+    h: 449
+  - full: media/projects/holyhell/screenshot-9-1920.webp
+    src: media/projects/holyhell/screenshot-9-800.webp
+    w: 800
+    h: 449
+  - full: media/projects/holyhell/screenshot-10-1920.webp
+    src: media/projects/holyhell/screenshot-10-800.webp
+    w: 800
+    h: 447
+  - full: media/projects/holyhell/screenshot-11-1920.webp
+    src: media/projects/holyhell/screenshot-11-800.webp
+    w: 800
+    h: 448
+  - full: media/projects/holyhell/screenshot-12-1920.webp
+    src: media/projects/holyhell/screenshot-12-800.webp
+    w: 800
+    h: 448
+  - full: media/projects/holyhell/screenshot-13-1920.webp
+    src: media/projects/holyhell/screenshot-13-800.webp
+    w: 800
+    h: 448
+  - full: media/projects/holyhell/screenshot-14-1920.webp
+    src: media/projects/holyhell/screenshot-14-800.webp
+    w: 800
+    h: 448
+  - full: media/projects/holyhell/screenshot-15-1920.webp
+    src: media/projects/holyhell/screenshot-15-800.webp
+    w: 800
+    h: 448
+  - full: media/projects/holyhell/screenshot-16-1920.webp
+    src: media/projects/holyhell/screenshot-16-800.webp
+    w: 800
+    h: 449
+  - full: media/projects/holyhell/screenshot-17-1920.webp
+    src: media/projects/holyhell/screenshot-17-800.webp
+    w: 800
+    h: 449
+  - full: media/projects/holyhell/screenshot-18-1920.webp
+    src: media/projects/holyhell/screenshot-18-800.webp
+    w: 800
+    h: 448
+  - full: media/projects/holyhell/screenshot-19-1920.webp
+    src: media/projects/holyhell/screenshot-19-800.webp
+    w: 800
+    h: 448
+  - full: media/projects/holyhell/screenshot-20-1920.webp
+    src: media/projects/holyhell/screenshot-20-800.webp
+    w: 800
+    h: 446
+  - full: media/projects/holyhell/screenshot-21-1920.webp
+    src: media/projects/holyhell/screenshot-21-800.webp
+    w: 800
+    h: 448
+  - full: media/projects/holyhell/screenshot-22-1920.webp
+    src: media/projects/holyhell/screenshot-22-800.webp
+    w: 800
+    h: 479
+  - full: media/projects/holyhell/enemies-1920.webp
+    src: media/projects/holyhell/enemies-800.webp
+    w: 800
+    h: 533
+- slug: find-your-everything
+  title: Find Your Everything
+  tagline: A short experience and abstract representation of real life dating
+  context: Game jam
+  studio: Red Oak Studios
+  genre: Experimental
+  year: '2019'
+  duration: 3 days
+  card: Ludum Dare 45
+  tile: media/projects/findyoureverything/spotlight-800.webp
+  banner: media/projects/findyoureverything/banner-1600.webp
+  about: 'FYE was developed for the Ludum Dare 45 game jam that had a duration of 3 days and whose theme was "Start
+    with nothing". It is an experimental game where we try to create a puzzling analogy to what finding the love
+    of your life might be like in real life.
+
+
+    The final result wasn''t as polished as we intended to, due to lack of time, but we got plenty of good feedback.'
+  roles:
+  - title: Programming
+    text: I was one of the programmers, working mostly on gameplay and the procedural animation.
+  - title: Game Design
+    text: I've worked on game design with my team as well as the game concept itself.
+  tags:
+  - Single-player
+  - Experimental
+  - Simulation
+  - Top-down
+  - 2D
+  synopsis: Find Your Everything is a short experimental game that abstractly represents the journey to find the
+    love of ones life.
+  links:
+  - label: Download Link
+    url: https://redoak-studios.itch.io/find-your-everything
+  gallery:
+  - full: media/projects/findyoureverything/ss1-1920.webp
+    src: media/projects/findyoureverything/ss1-800.webp
+    w: 800
+    h: 500
+  - full: media/projects/findyoureverything/ss3-1920.webp
+    src: media/projects/findyoureverything/ss3-800.webp
+    w: 800
+    h: 500
+  - full: media/projects/findyoureverything/ss4-1920.webp
+    src: media/projects/findyoureverything/ss4-800.webp
+    w: 800
+    h: 499
+  - full: media/projects/findyoureverything/ss5-1920.webp
+    src: media/projects/findyoureverything/ss5-800.webp
+    w: 800
+    h: 500
+  - full: media/projects/findyoureverything/ss6-1920.webp
+    src: media/projects/findyoureverything/ss6-800.webp
+    w: 800
+    h: 500
+  - full: media/projects/findyoureverything/feedback1-1920.webp
+    src: media/projects/findyoureverything/feedback1-800.webp
+    w: 800
+    h: 626
+- slug: bernardino
+  title: Bernardino
+  tagline: The epic physics-based adventure of an elastic man
+  context: Student
+  studio: Red Oak Studios
+  genre: Physics-based adventure
+  duration: 4 months
+  card: Solo programmer
+  tile: media/projects/bernardino/banner-square-800.webp
+  banner: media/projects/bernardino/banner-1600.webp
+  about: 'Bernardino was a Unity project developed in 4 months by my group and me for the last semester of the second
+    year. Since we were working on two big projects for that semester - Bernardino and Heróis do Mar - we decided
+    to do a proper division of tasks. So we all worked on the game design of both projects, but split into 2 groups
+    for the rest of their development, still side-by-side giving feedback and sharing thoughts.
+
+
+    Bernardino was an incredibly challenging project, as I had to implement a lot of physics behaviours. I also
+    took my first steps in procedural animation for this project and improved my AI skills by tackling the bosses.
+
+
+    The project remains a vertical slice.'
+  roles:
+  - title: Programming
+    text: I was Bernardino's solo programmer.
+  - title: Game Design
+    text: I've worked on game design side-by-side with my team.
+  - title: 2D Art
+    text: I designed the game's UI elements and I was also responsible for creating the official documents and web/2D
+      content.
+  - title: 3D Art
+    text: I was responsible for modelling the world's terrain and some smaller models.
+  - title: Animation
+    text: I took my first steps in procedural animation and also created some basic animations within the Unity
+      engine itself.
+  tags:
+  - Single-player
+  - Physics-based
+  - Adventure
+  - 3rd Person
+  - 3D
+  synopsis: Bernardino is a third-person physics-based adventure game full of challenging obstacles and giant monsters.
+    Using your elastic powers, venture through its dangerous world to save your village’s ancient wizard, you are
+    the chosen one after all!
+  links:
+  - label: Download Link
+    url: https://redoak-studios.itch.io/bernardino
+  docs:
+  - url: https://drive.google.com/file/d/1658AcSJxnIh_Mk0yBZCu-jrl0-kgQhiC/view?usp=sharing
+    img: media/projects/bernardino/spec-sheet-800.webp
+  - url: https://drive.google.com/file/d/1qfslIUACRHAXIClrVzTZwt7hE4GRTBWL/view?usp=sharing
+    img: media/projects/bernardino/gdd-1600.webp
+  gallery:
+  - full: media/projects/bernardino/banner-square-1920.webp
+    src: media/projects/bernardino/banner-square-800.webp
+    w: 800
+    h: 800
+  - full: media/projects/bernardino/ss1-1920.webp
+    src: media/projects/bernardino/ss1-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/bernardino/ss2-1920.webp
+    src: media/projects/bernardino/ss2-800.webp
+    w: 800
+    h: 376
+  - full: media/projects/bernardino/ss3-1920.webp
+    src: media/projects/bernardino/ss3-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/bernardino/ss4-1920.webp
+    src: media/projects/bernardino/ss4-800.webp
+    w: 800
+    h: 377
+  - full: media/projects/bernardino/ss5-1920.webp
+    src: media/projects/bernardino/ss5-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/bernardino/ss6-1920.webp
+    src: media/projects/bernardino/ss6-800.webp
+    w: 800
+    h: 378
+  - full: media/projects/bernardino/ss7-1920.webp
+    src: media/projects/bernardino/ss7-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/bernardino/ss8-1920.webp
+    src: media/projects/bernardino/ss8-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/bernardino/spotlight-1920.webp
+    src: media/projects/bernardino/spotlight-800.webp
+    w: 800
+    h: 1120
+  - full: media/projects/bernardino/poster-1920.webp
+    src: media/projects/bernardino/poster-800.webp
+    w: 800
+    h: 1120
+- slug: herois-do-mar
+  title: Heróis do Mar
+  tagline: An arena brawler enriched with portuguese history
+  context: Student
+  studio: Red Oak Studios
+  genre: Arena brawler
+  duration: 4 months
+  card: Game designer · Best Concept Award
+  tile: media/projects/heroisdomar/banner1-800.webp
+  banner: media/projects/heroisdomar/banner1-1600.webp
+  about: 'My team and I developed Heróis do Mar in Unity in about 4 months, at the same time as Bernardino. We wanted
+    to bring some of our country''s history into a fun multiplayer game that we could all play together, so we opted
+    for an arena brawler. This was the game that I enjoyed the most when it came to working on game design, specially
+    conceptualizing the characters and iterating on their abilities.
+
+
+    Heróis do Mar has won the Best Concept Award of the year prized by my university and it was also a finalist
+    contestant at Indie X in 2019.'
+  roles:
+  - title: Game Design
+    text: I was one of the game designers, working on the combat, characters, map, progression and every other part
+      of the design.
+  tags:
+  - Multiplayer
+  - Arena Brawler
+  - Top-down
+  - 3D
+  synopsis: Heróis do Mar is an arena brawler whose characters are portuguese historic figures. Each fighter has
+    their own set of abilities which the players have to skillfully use to defeat their opponents.
+  links:
+  - label: Download Link
+    url: https://redoak-studios.itch.io/herois-do-mar
+  gallery:
+  - full: media/projects/heroisdomar/banner1-1920.webp
+    src: media/projects/heroisdomar/banner1-800.webp
+    w: 800
+    h: 359
+  - full: media/projects/heroisdomar/ss3-1920.webp
+    src: media/projects/heroisdomar/ss3-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/heroisdomar/ss7-1920.webp
+    src: media/projects/heroisdomar/ss7-800.webp
+    w: 800
+    h: 447
+  - full: media/projects/heroisdomar/ss6-1920.webp
+    src: media/projects/heroisdomar/ss6-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/heroisdomar/ss4-1920.webp
+    src: media/projects/heroisdomar/ss4-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/heroisdomar/spotlight2-1920.webp
+    src: media/projects/heroisdomar/spotlight2-800.webp
+    w: 800
+    h: 485
+  - full: media/projects/heroisdomar/ss1-1920.webp
+    src: media/projects/heroisdomar/ss1-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/heroisdomar/ss5-1920.webp
+    src: media/projects/heroisdomar/ss5-800.webp
+    w: 800
+    h: 450
+- slug: zoo-quest
+  title: Zoo Quest
+  tagline: Never have rhyming riddles been more fun
+  context: Student
+  studio: Red Oak Studios
+  genre: Riddle walking sim
+  duration: 5 months
+  card: Solo programmer
+  tile: media/projects/zooquest/spotlight-800.webp
+  banner: media/projects/zooquest/spotlight-1600.webp
+  about: 'Zoo Quest was a Unity project developed in about 5 months for the first semester of the second year. That
+    semester, we were assigned to create a Walking Simulator game, which was something we had never done before.
+    So the main challenge was to make a walking sim with basically no mechanical challenge but still fun and really
+    enjoyable to play. Rhyming riddles came to mind and I believe it was a perfect choice to base the gameplay around
+    them.
+
+
+    In this stage of my course, I started to learn about hierarchy, interfaces and design patterns, which I applied
+    when programming Zoo Quest.'
+  roles:
+  - title: Programming
+    text: I was Zoo Quest's solo programmer.
+  - title: Game Design
+    text: I've worked on game design and world design side-by-side with my team.
+  - title: 2D Art
+    text: I designed the game's UI elements and I was also responsible for creating the official documents and web/2D
+      content.
+  - title: 3D Art
+    text: I was responsible for many different models but I wasn't the main 3D artist.
+  tags:
+  - Single-player
+  - Riddle/Puzzle
+  - Walking Simulator
+  - 1st Person
+  - 3D
+  synopsis: Monkeys have escaped from their cage, and as a Zoo Keeper, it is your duty to find them and bring them
+    back to where they're safe! Explore the zoo and talk to its animals as they give you clues in exchange for favors!
+    The game consists mostly of rhyming riddles so put your riddle-solving skills to the test and find all the lost
+    monkeys!
+  links:
+  - label: Download Link
+    url: https://redoak-studios.itch.io/zoo-quest
+  docs:
+  - url: https://drive.google.com/file/d/1QlopuHG0K_5S5J9KYNzXtNZMcGoEL1sx/view?usp=sharing
+    img: media/projects/zooquest/spec-sheet-1600.webp
+  gallery:
+  - full: media/projects/zooquest/5-1920.webp
+    src: media/projects/zooquest/5-800.webp
+    w: 800
+    h: 375
+  - full: media/projects/zooquest/1-1920.webp
+    src: media/projects/zooquest/1-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/zooquest/2-1920.webp
+    src: media/projects/zooquest/2-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/zooquest/3-1920.webp
+    src: media/projects/zooquest/3-800.webp
+    w: 800
+    h: 379
+  - full: media/projects/zooquest/4-1920.webp
+    src: media/projects/zooquest/4-800.webp
+    w: 800
+    h: 363
+- slug: illuminants
+  title: Illuminants
+  tagline: Simplistic and relaxing yet very challenging puzzle game
+  context: Student
+  studio: Red Oak Studios
+  genre: Puzzle
+  duration: 4 months
+  card: Lead programmer · FNAC Best Game
+  tile: media/projects/illuminants/spotlight2-800.webp
+  banner: media/projects/illuminants/banner-1600.webp
+  about: 'Illuminants was the first game I ever developed in Unity. My team and I worked on it for about 4 months
+    alongside ATMU (another project of ours) and we got lots of praise from colleagues and professors just by the
+    concept itself. We were prized the Best Videogame award by our University, competing against projects from all
+    of our course''s years.
+
+
+    We displayed the game in multiple events in Portugal and it was really well embraced by the community.'
+  roles:
+  - title: Programming
+    text: I was Illuminants lead programmer.
+  - title: Game Design
+    text: I've worked on both game design and level design side-by-side with my colleagues.
+  - title: UI Design
+    text: I was responsible for implementing the 3D interactive menus and creating the gameplay UI.
+  - title: Promo Art
+    text: I was also responsible for creating promo-art and official documents for the game like the Artbook.
+  tags:
+  - Single-player
+  - Puzzle
+  - Top-down
+  - 3D
+  synopsis: Illuminants is a puzzle-solving game in which the player controls three characters simultaneously and
+    has to get each of them to their respective destinations. Put yourself to the test with all of the challenging
+    and mind-bugging puzzles the game has to offer!
+  links:
+  - label: Download Link
+    url: https://redoak-studios.itch.io/illuminants
+  youtube: -r2_EzN8vMw
+  docs:
+  - url: https://drive.google.com/file/d/1VEG4dLUYwwNeVSmy2bRXunySITGayl9E/view?usp=sharing
+    img: media/projects/illuminants/artbook-1600.webp
+  gallery:
+  - full: media/projects/illuminants/ss-1-1920.webp
+    src: media/projects/illuminants/ss-1-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/illuminants/ss-3-1920.webp
+    src: media/projects/illuminants/ss-3-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/illuminants/ss-4-1920.webp
+    src: media/projects/illuminants/ss-4-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/illuminants/ss-5-1920.webp
+    src: media/projects/illuminants/ss-5-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/illuminants/ss-6-1920.webp
+    src: media/projects/illuminants/ss-6-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/illuminants/ss-2-1920.webp
+    src: media/projects/illuminants/ss-2-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/illuminants/banner2-1920.webp
+    src: media/projects/illuminants/banner2-800.webp
+    w: 800
+    h: 633
+  - full: media/projects/illuminants/poster-3-1920.webp
+    src: media/projects/illuminants/poster-3-800.webp
+    w: 800
+    h: 1120
+  - full: media/projects/illuminants/wallpaper-1-1920.webp
+    src: media/projects/illuminants/wallpaper-1-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/illuminants/wallpaper-2-1920.webp
+    src: media/projects/illuminants/wallpaper-2-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/illuminants/poster-1-1920.webp
+    src: media/projects/illuminants/poster-1-800.webp
+    w: 800
+    h: 1120
+  - full: media/projects/illuminants/poster-2-1920.webp
+    src: media/projects/illuminants/poster-2-800.webp
+    w: 800
+    h: 1120
+- slug: atmu
+  title: ATMU
+  tagline: Find your way back home in this post-apocalyptic world
+  context: Student
+  studio: Lusófona
+  genre: Side-scrolling puzzle
+  duration: 4 months
+  card: Programmer · Honorable Mention
+  tile: media/projects/atmu/banner-800.webp
+  banner: media/projects/atmu/banner-1600.webp
+  about: 'ATMU was developed in about 4 months alongside Illuminants. It was a 1st year project and the one that
+    most developed my programming skills in that year. The game design and level design were also incredibly challenging
+    specially given the experience my team and I had, but I''m proud to say that it worked out great and I gained
+    a great amount of experience from it.
+
+
+    The game has been showcased in many events and has won an Honorable Mention award given by my university.'
+  roles:
+  - title: Programming
+    text: I was one of ATMU's programmers.
+  - title: Game Design
+    text: I've worked on both game design and level design side-by-side with my team.
+  tags:
+  - Single-player
+  - Puzzle-solving
+  - Side scroller
+  - 2D
+  synopsis: ATMU is a 2D side-scroller game, where an abandoned robot tries to find his way home by overcoming obstacles
+    and solving puzzles on a deserted planet.
+  links:
+  - label: Download Link
+    url: https://videojogoslusofona.itch.io/atmu
+  gallery:
+  - full: media/projects/atmu/banner-1920.webp
+    src: media/projects/atmu/banner-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/atmu/ss1-1920.webp
+    src: media/projects/atmu/ss1-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/atmu/ss2-1920.webp
+    src: media/projects/atmu/ss2-800.webp
+    w: 800
+    h: 450
+  - full: media/projects/atmu/ss3-1920.webp
+    src: media/projects/atmu/ss3-800.webp
+    w: 800
+    h: 450
