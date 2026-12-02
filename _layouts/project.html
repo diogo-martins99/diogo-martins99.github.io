@@ -113,7 +113,7 @@ body_class: project
 			{% if g.clip %}
 			<div class="shot block"><video class="lazy-video" data-src="{{ g.clip }}" poster="{{ g.poster }}" width="{{ g.w }}" height="{{ g.h }}" muted loop playsinline preload="none" aria-label="{{ p.title }} gameplay clip"></video></div>
 			{% else %}
-			<a class="shot block" href="{{ g.full }}" data-lightbox><img src="{{ g.src }}" alt="{{ p.title }} screenshot {{ forloop.index }}" {% if g.w > 0 %}width="{{ g.w }}" height="{{ g.h }}"{% endif %} loading="lazy"></a>
+			<a class="shot block" href="{{ g.full }}" data-lightbox><img src="{{ g.src }}" alt="{% if g.alt %}{{ g.alt }}{% else %}{{ p.title }} screenshot {{ forloop.index }}{% endif %}" {% if g.w > 0 %}width="{{ g.w }}" height="{{ g.h }}"{% endif %} loading="lazy"></a>
 			{% endif %}
 			{% endfor %}
 		</div>

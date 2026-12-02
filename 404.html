@@ -1,0 +1,21 @@
+---
+layout: default
+title: Page not found
+permalink: /404.html
+sitemap: false
+body_class: notfound
+---
+{% comment %} GitHub Pages serves this for any missing URL, at any depth, so every link here is absolute. {% endcomment %}
+<section class="wrap notfound-body">
+	<p class="eyebrow">Error 404</p>
+	<h1>This level doesn't exist.</h1>
+	<p class="lede">The page you were looking for has moved or never existed. The site was redesigned recently, so an old link may point somewhere that's gone.</p>
+	<div class="btns">
+		<a class="btn" href="{{ '/' | absolute_url }}">Back to the home page</a>
+		<a class="btn btn-yellow" href="{{ '/' | absolute_url }}#work">See my work</a>
+	</div>
+	<h2>Or jump straight to a project</h2>
+	<ul class="pills notfound-links">
+		{% for p in site.data.projects %}<li><a href="{{ '/' | absolute_url }}{{ p.slug }}.html">{{ p.title }}</a></li>{% endfor %}
+	</ul>
+</section>

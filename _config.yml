@@ -17,6 +17,8 @@ person:
   github: https://github.com/diogo-martins99
 
 markdown: kramdown
+plugins:
+  - jekyll-sitemap   # builds /sitemap.xml; supported by GitHub Pages
 exclude:
   - tools/
   - README.txt
