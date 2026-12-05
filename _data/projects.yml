@@ -103,6 +103,14 @@
     src: media/projects/plasticheroes/plastic-heroes-1-800.webp
     w: 800
     h: 467
+  - clip: media/projects/plasticheroes/red-arm-combat.mp4
+    poster: media/projects/plasticheroes/red-arm-combat-poster.webp
+    w: 1280
+    h: 718
+  - clip: media/projects/plasticheroes/legs-knocked-off.mp4
+    poster: media/projects/plasticheroes/legs-knocked-off-poster.webp
+    w: 1280
+    h: 718
   - clip: media/projects/plasticheroes/wall-run.mp4
     poster: media/projects/plasticheroes/wall-run-poster.webp
     w: 500
