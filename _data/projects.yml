@@ -22,6 +22,42 @@
 
     It is still in development, with the release date to be announced. It was first developed under the name
     Plastic Heroes.'
+  notice: 'Most of what''s shown on this page is from **before Shelf Heroes signed its publishing deal**, so it is
+    quite out of date. I''m not allowed to show most of the work from the years since until the game launches.
+    The section **Since the publishing deal** describes it briefly, and the part-swapping system is the one piece
+    I can already show.'
+  later_work:
+    title: Since the publishing deal
+    text: 'Since the deal I''ve stayed on as the game''s core gameplay programmer and one of its core game
+      designers. I build the player and combat systems, tools for designers and technical art, and I carry much
+      of the day-to-day design work: writing the design specifications, running content and balancing passes,
+      and bridging design and code across the team. More detail, with footage, will follow when the game is
+      released.'
+    bullets:
+    - A modular part-swapping system, with runtime animation rigging that lets heroes with very different proportions
+      share one set of animations
+    - Data-driven player movement and combat systems, designed and implemented
+    - Enemy navigation for ground and flying AI
+    - Editor, debug and capture tools for designers and trailers
+    - Design specifications, content and balancing passes
+    - Shaders, lighting and performance optimisation in Unity
+  showcase:
+    title: 'One I can show: modular part-swapping'
+    text: 'Heroes are built from swappable toy parts. I built the runtime rig behind it: any head, torso, arms and
+      legs can be combined in the middle of a run, the rig adapts the animations to each part''s proportions, and
+      the equipped legs decide how the hero moves. Prototype footage from our test range.'
+    clips:
+    - src: media/projects/plasticheroes/part-swap.mp4
+      poster: media/projects/plasticheroes/part-swap-poster.webp
+      w: 1280
+      h: 720
+      caption: The bunny legs stay on while the arms swap, and the animation holds for each new pair of arms.
+    - src: media/projects/plasticheroes/legs-drive-animation.mp4
+      poster: media/projects/plasticheroes/legs-drive-animation-poster.webp
+      w: 960
+      h: 540
+      caption: Swapping legs changes the whole walk and run, because each pair brings its own movement.
+  roles_title: What I did before the deal
   roles:
   - title: Pre-production R&D
     text: This was our first ever tackle at a multiplayer FPS so there was a lot of research involved before ever

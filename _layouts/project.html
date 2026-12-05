@@ -14,6 +14,13 @@ body_class: project
 		<p class="lede">{{ p.tagline }}</p>
 	</header>
 
+	{% if p.notice %}
+	<aside class="notice block" role="note">
+		<span class="notice-chip">Heads up</span>
+		{{ p.notice | markdownify }}
+	</aside>
+	{% endif %}
+
 	{% if p.loop and p.loop.w > p.loop.h %}
 	<div class="project-hero block">
 		<video class="lazy-video" data-src="{{ p.loop.src }}" poster="{{ p.loop.poster }}" width="{{ p.loop.w }}" height="{{ p.loop.h }}" muted loop playsinline preload="none" aria-label="{{ p.title }} gameplay loop"></video>
@@ -33,13 +40,38 @@ body_class: project
 			</section>
 
 			<section>
-				<h2>What I did</h2>
+				<h2>{{ p.roles_title | default: 'What I did' }}</h2>
 				<ul class="roles">
 					{% for r in p.roles %}
 					<li class="block"><b>{{ r.title }}</b><span>{{ r.text }}</span></li>
 					{% endfor %}
 				</ul>
 			</section>
+
+			{% if p.later_work %}
+			<section class="later-work">
+				<h2>{{ p.later_work.title }}</h2>
+				{{ p.later_work.text | markdownify }}
+				<ul class="checks">
+					{% for b in p.later_work.bullets %}<li>{{ b }}</li>{% endfor %}
+				</ul>
+			</section>
+			{% endif %}
+
+			{% if p.showcase %}
+			<section class="showcase">
+				<h2>{{ p.showcase.title }}</h2>
+				{{ p.showcase.text | markdownify }}
+				<div class="showcase-clips">
+					{% for c in p.showcase.clips %}
+					<figure>
+						<div class="shot block"><video class="lazy-video" data-src="{{ c.src }}" poster="{{ c.poster }}" width="{{ c.w }}" height="{{ c.h }}" muted loop playsinline preload="none" aria-label="{{ c.caption }}"></video></div>
+						<figcaption>{{ c.caption }}</figcaption>
+					</figure>
+					{% endfor %}
+				</div>
+			</section>
+			{% endif %}
 
 			{% if p.breakdowns and p.breakdowns_draft != true %}
 			<section id="breakdowns">

@@ -172,6 +172,19 @@ a.shot:hover { transform: translateY(-2px); }
 .next span { font-family: var(--display); font-weight: 700; }
 .next b { font-family: var(--display); font-size: 1.4rem; }
 
+/* Notice + later work (projects under NDA) */
+.notice { background: var(--yellow-tint); padding: 16px 20px 6px; display: grid; gap: 6px; justify-items: start; margin-bottom: 28px; max-width: 860px; }
+.notice p { margin: 0 0 10px; }
+.notice-chip { font-family: var(--display); font-weight: 800; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; background: var(--ink); color: var(--white); padding: 2px 9px; border-radius: 999px; }
+.checks { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 8px; }
+.checks li { position: relative; padding-left: 30px; }
+.checks li::before { content: ""; position: absolute; left: 0; top: .3em; width: 16px; height: 16px; border-radius: 5px; border: 2px solid var(--ink); background: var(--green); box-shadow: 2px 2px 0 var(--ink); }
+
+.showcase-clips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 16px; }
+.showcase-clips figure { margin: 0; }
+.showcase-clips figcaption { font-size: .9rem; color: var(--ink-soft); padding: 10px 2px 0; }
+@media (max-width: 760px) { .showcase-clips { grid-template-columns: 1fr; } }
+
 /* Lightbox */
 .lightbox { border: 3px solid var(--ink); border-radius: var(--radius); padding: 0; max-width: min(1200px, 94vw); background: var(--ink); overflow: visible; }
 .lightbox::backdrop { background: rgba(22, 25, 43, .8); }
