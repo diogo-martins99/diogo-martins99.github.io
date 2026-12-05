@@ -1,9 +1,9 @@
 - slug: shelf-heroes
   title: Shelf Heroes
-  tagline: A fast-paced roguelite co-op FPS in a kid’s imaginative world.
+  tagline: A fast-paced roguelite co-op shooter in a kid’s imaginative world.
   context: Studio
   studio: Fun Punch Games
-  genre: Co-op roguelite FPS
+  genre: Co-op roguelite shooter (first & third person)
   platforms: PC (Steam)
   featured: 1
   year: TBC
@@ -60,7 +60,7 @@
   roles_title: What I did before the deal
   roles:
   - title: Pre-production R&D
-    text: This was our first ever tackle at a multiplayer FPS so there was a lot of research involved before ever
+    text: This was our first ever tackle at a multiplayer shooter so there was a lot of research involved before ever
       opening Unity and starting to develop game systems.
   - title: Fast Prototyping
     text: I was responsible for the implementation of core game systems that were mandatory in the prototype stage
@@ -81,7 +81,7 @@
   tags:
   - Roguelite
   - Multiplayer Co-op
-  - First-Person Shooter
+  - First & Third-Person Shooter
   synopsis: Mix & match toy parts to create a unique set of abilities and face unpredictable challenges in tiny
     worlds, all while uncovering a heart warming mystery as your life unpredictably shifts!
   links:
