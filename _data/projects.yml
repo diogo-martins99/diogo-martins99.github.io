@@ -11,10 +11,10 @@
   tile: media/projects/plasticheroes/plastic-heroes-800.webp
   banner: media/projects/plasticheroes/hub-1600.webp
   loop:
-    src: media/projects/plasticheroes/combat-loop.mp4
-    poster: media/projects/plasticheroes/combat-loop-poster.webp
+    src: media/projects/plasticheroes/gameplay-run.mp4
+    poster: media/projects/plasticheroes/gameplay-run-poster.webp
     w: 1280
-    h: 720
+    h: 718
   about: 'Shelf Heroes is Fun Punch Games'' own IP, published by Gameforge. It began as a drawing by our concept
     artist that the whole team fell in love with. We built a first version in a one-week game jam, and the result
     was strong enough to take into full production.
@@ -107,10 +107,6 @@
     poster: media/projects/plasticheroes/wall-run-poster.webp
     w: 500
     h: 230
-  - clip: media/projects/plasticheroes/gameplay-optimized.mp4
-    poster: media/projects/plasticheroes/gameplay-optimized-poster.webp
-    w: 800
-    h: 448
   - clip: media/projects/plasticheroes/rex-optimized.mp4
     poster: media/projects/plasticheroes/rex-optimized-poster.webp
     w: 600
