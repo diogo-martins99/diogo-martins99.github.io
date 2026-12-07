@@ -88,8 +88,8 @@
   - label: Wishlist on Steam
     url: https://store.steampowered.com/app/3151140/Shelf_Heroes/
   video:
-    src: media/projects/plasticheroes/gameplay-footage-compressed.mp4
-    poster: media/projects/plasticheroes/gameplay-footage-compressed-poster.webp
+    src: media/projects/plasticheroes/combat-loop.mp4
+    poster: media/projects/plasticheroes/combat-loop-poster.webp
   gallery:
   - full: media/projects/plasticheroes/plastic-heroes-1920.webp
     src: media/projects/plasticheroes/plastic-heroes-800.webp
@@ -109,6 +109,10 @@
     h: 718
   - clip: media/projects/plasticheroes/legs-knocked-off.mp4
     poster: media/projects/plasticheroes/legs-knocked-off-poster.webp
+    w: 1280
+    h: 718
+  - clip: media/projects/plasticheroes/level-up-crit-shotgun.mp4
+    poster: media/projects/plasticheroes/level-up-crit-shotgun-poster.webp
     w: 1280
     h: 718
   - clip: media/projects/plasticheroes/wall-run.mp4
